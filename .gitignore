@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+supabase/.env.functions
+android
+ios
+*.json.key

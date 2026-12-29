@@ -1,0 +1,27 @@
+{
+ "name": "logi-market",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "dev": "vite",
+  "build": "vite build",
+  "preview": "vite preview",
+  "cap:sync": "vite build && cap sync"
+ },
+ "dependencies": {
+  "@supabase/supabase-js": "^2.45.0",
+  "react": "^18.3.1",
+  "react-dom": "^18.3.1",
+  "leaflet": "^1.9.4",
+  "@capacitor/core": "^6.1.2",
+  "@capacitor-community/background-geolocation": "^1.2.0",
+  "@capacitor/push-notifications": "^6.0.2"
+ },
+ "devDependencies": {
+  "@vitejs/plugin-react": "^4.3.1",
+  "vite": "^5.4.0",
+  "@capacitor/cli": "^6.1.2",
+  "@capacitor/android": "^6.1.2",
+  "@capacitor/ios": "^6.1.2"
+ }
+}
